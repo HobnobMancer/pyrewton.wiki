@@ -1,6 +1,12 @@
-# Predicated errors and bugs in the Python Extract_genomes_NCBI.py file
+# Planning error catching and testing python modules
 
-## Predicated bugs/errors
+**Contents table**
+
+- [Predicated errors and bugs in Python get_ncbi_genomes.py](#Predicated_errors_and_bugs_in_Python_get_ncbi_genomes.py)
+
+## Predicated errors and bugs in Python get_ncbi_genomes.py
+
+### Predicated bugs/errors
 
 _Solution to all_ `IOerror: network error` _is to retry._
 _Do this automatically by writing in the script to retry or_\

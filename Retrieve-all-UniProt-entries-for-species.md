@@ -15,6 +15,7 @@
 - go(molecular function)
 - go(biological process)
 - sequence (Aa) - *can this be retrieved as a column? If not retrieve and add column to data-frame*
+
 **Module:** This script will fit in the `genbank` module, although this module maybe renamed to `annotations` because this is the overall common aim of the scripts. Alternatively, the script will be part of a new module called `annotations`, which will include future scripts that deal with collating, filtering and/or processing the retrieved annotations.
 
 ## Script structure

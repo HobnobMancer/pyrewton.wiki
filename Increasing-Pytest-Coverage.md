@@ -2,6 +2,10 @@
 
 This page discusses proposals and plans to increase the coverage by Pytest.
 
+## Pytest structuring
+
+- Separate out parser, logger and directory handling tests into separate test fills for easier navigation of test  directory
+
 ## get_ncbi_genomes.py
 
 - Current coverage is 38%. Calling to Entrez to retrieve accession numbers and download GenBank files.
